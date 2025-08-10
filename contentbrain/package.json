@@ -1,0 +1,16 @@
+{
+  "name": "contentbrain",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "postinstall": "npm --prefix apps/api run prisma:generate || true",
+    "dev": "npm run -ws dev",
+    "build": "npm run -ws build",
+    "start": "npm run -ws start",
+    "lint": "npm run -ws lint"
+  }
+}
